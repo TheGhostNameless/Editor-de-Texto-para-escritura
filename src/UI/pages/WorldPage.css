@@ -1,0 +1,21 @@
+.world-page { width: min(1100px, 100%); margin: 0 auto; padding: 34px clamp(20px, 5vw, 64px); overflow: auto; }
+.world-header { display: flex; justify-content: space-between; align-items: center; gap: 18px; border-bottom: 1px solid var(--border); padding-bottom: 22px; }
+.world-header h1 { margin: 0 0 6px; font-size: 28px; font-weight: 600; }
+.world-header p { margin: 0; color: var(--muted); font-size: 13px; }
+.world-filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 20px 0; }
+.filter-chip { border: 1px solid var(--border); border-radius: 999px; padding: 7px 12px; background: var(--surface); color: var(--muted); cursor: pointer; font-size: 12px; }
+.filter-chip.selected { border-color: var(--accent); color: var(--accent); background: #cfaaf714; }
+.entity-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; }
+.entity-card { min-width: 0; padding: 16px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); }
+.entity-type { color: var(--accent); font-size: 11px; }
+.entity-card h3 { margin: 8px 0 14px; font-size: 16px; font-weight: 550; overflow-wrap: anywhere; }
+.entity-card small { color: var(--muted); }
+.entity-actions { display: flex; gap: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+.entity-actions button { border: 0; padding: 2px 0; background: transparent; color: var(--muted); cursor: pointer; font-size: 12px; }
+.entity-actions button:hover { color: var(--text); }
+.empty-world { color: var(--muted); padding: 28px 4px; }
+@media (max-width: 650px) { .app { grid-template-columns: 190px 1fr; } .world-header { align-items: flex-start; flex-direction: column; } .doc-header { padding: 10px; gap: 6px; } .save-status { min-width: auto; } }
+
+.world-placeholder { margin-top:24px; padding:28px; border:1px dashed var(--border); border-radius:12px; color:var(--muted); background:var(--surface); }
+.world-placeholder strong { display:block; margin-bottom:8px; color:var(--text); }
+.world-placeholder p { max-width:620px; margin:0; line-height:1.6; font-size:13px; }

@@ -1,0 +1,21 @@
+/* EDT-04 · SRS */
+.srs-page { width: min(1240px, 100%); margin: 0 auto; padding: 34px clamp(18px, 4vw, 54px) 56px; overflow: auto; height: 100%; }
+.srs-header { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; margin-bottom:24px; }
+.srs-header h1 { margin:5px 0 7px; font-size:30px; }
+.srs-header p, .srs-section-head p, .srs-index p { margin:0; color:var(--muted); font-size:13px; }
+.srs-eyebrow { color:var(--accent); font-size:10px; letter-spacing:.16em; font-weight:700; }
+.srs-stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:22px; }
+.srs-stats article { display:flex; flex-direction:column; gap:4px; padding:16px; border:1px solid var(--border); border-radius:12px; background:var(--surface); }
+.srs-stats strong { font-size:25px; }.srs-stats span { color:var(--muted); font-size:12px; }
+.srs-section { padding:20px; margin-bottom:18px; border:1px solid var(--border); border-radius:13px; background:var(--surface); }
+.srs-section-head { display:flex; justify-content:space-between; align-items:flex-end; gap:18px; }.srs-section h2 { margin:0 0 5px; font-size:18px; }
+.srs-tools { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px; }.srs-tools input { min-width:190px; padding:8px 10px; border:1px solid var(--border); border-radius:7px; background:var(--surface-2); color:var(--text); }
+.srs-filters { display:flex; gap:7px; margin:16px 0; }.srs-table-wrap { overflow:auto; border:1px solid var(--border); border-radius:9px; }
+.srs-table { width:100%; border-collapse:collapse; min-width:760px; font-size:12px; }.srs-table th { padding:11px; text-align:left; color:var(--muted); font-weight:600; background:var(--surface-2); }.srs-table td { padding:12px 11px; border-top:1px solid var(--border); vertical-align:top; }.srs-table td:nth-child(2) { min-width:170px; }.srs-table td:nth-child(3) { min-width:220px; white-space:pre-wrap; }.srs-table td small { display:block; margin-top:4px; color:var(--muted); }.srs-table code { color:var(--accent); font-weight:700; }
+.srs-pill { display:inline-block; padding:4px 8px; border-radius:999px; background:var(--surface-2); color:var(--muted); white-space:nowrap; }.priority-alta { color:#ff8c8c; }.priority-media { color:#e7bd75; }.priority-baja { color:#80c99a; }
+.srs-row-actions { display:flex; gap:8px; white-space:nowrap; }.srs-row-actions button { padding:3px 0; border:0; background:transparent; color:var(--accent); cursor:pointer; font-size:12px; }.srs-empty { display:flex; flex-direction:column; gap:5px; padding:34px; align-items:center; color:var(--muted); }.srs-empty strong { color:var(--text); }.srs-feedback { margin:12px 0 0; color:var(--accent); font-size:12px; }
+.srs-index pre { max-height:270px; overflow:auto; margin:16px 0 0; padding:16px; border:1px solid var(--border); border-radius:8px; background:var(--surface-2); color:var(--text); white-space:pre-wrap; font:12px/1.7 Consolas,monospace; }
+.srs-modal { width:min(650px,100%); max-height:90vh; overflow:auto; padding:22px; border:1px solid var(--border); border-radius:14px; background:var(--surface); box-shadow:0 20px 70px #000a; }.srs-modal header { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:18px; }.srs-modal h2 { margin:0 0 5px; }.srs-modal header p { margin:0; color:var(--muted); font-size:12px; }.srs-modal header button { border:0; background:transparent; color:var(--muted); cursor:pointer; font-size:18px; }
+.srs-modal label { display:flex; flex-direction:column; gap:6px; margin:12px 0; color:var(--muted); font-size:12px; }.srs-modal input,.srs-modal textarea,.srs-modal select { width:100%; padding:9px 10px; border:1px solid var(--border); border-radius:7px; background:var(--surface-2); color:var(--text); font:inherit; }.srs-modal textarea { resize:vertical; }.srs-form-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }.srs-modal footer { display:flex; justify-content:flex-end; gap:9px; margin-top:20px; }
+@media(max-width:850px){.srs-header,.srs-section-head{align-items:flex-start;flex-direction:column}.srs-tools{justify-content:flex-start;width:100%}.srs-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.srs-stats{grid-template-columns:1fr 1fr}.srs-tools input{width:100%}.srs-form-grid{grid-template-columns:1fr}}

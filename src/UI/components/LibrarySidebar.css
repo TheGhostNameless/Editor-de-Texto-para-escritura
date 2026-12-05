@@ -1,0 +1,26 @@
+/* Acciones individuales de cada documento en la biblioteca lateral */
+.doc-row { position: relative; display: flex; align-items: center; min-width: 0; border-radius: 8px; }
+.doc-row:hover, .doc-row.active { background: var(--surface-2); }
+.doc-row .doc-item { flex: 1; min-width: 0; padding-right: 4px; }
+.doc-row.active .doc-item { color: var(--accent); background: transparent; }
+.doc-menu-wrap { position: relative; flex: 0 0 auto; padding-right: 4px; }
+.doc-menu-trigger { width: 28px; height: 28px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); cursor: pointer; font-size: 20px; line-height: 1; opacity: 0; }
+.doc-row:hover .doc-menu-trigger, .doc-row.active .doc-menu-trigger, .doc-menu-trigger:focus-visible { opacity: 1; }
+.doc-menu-trigger:hover { color: var(--text); background: #ffffff12; }
+.doc-context-menu { position: absolute; top: 30px; right: 2px; z-index: 60; width: 178px; padding: 5px; border: 1px solid var(--border); border-radius: 9px; background: var(--surface-2); box-shadow: 0 10px 28px #0009; }
+.doc-context-menu button { display: block; width: 100%; padding: 9px 10px; border: 0; border-radius: 6px; background: transparent; color: var(--text); text-align: left; cursor: pointer; font-size: 12px; }
+.doc-context-menu button:hover { background: #ffffff10; }
+@media (hover: none) { .doc-menu-trigger { opacity: 1; } }
+
+/* Biblioteca: árbol jerárquico de proyecto */
+.library-tree { flex: 1 1 auto; min-height: 0; overflow: auto; padding: 8px 8px 12px; }
+.tree-row { display:flex; align-items:center; gap:7px; width:100%; min-height:31px; padding:6px 8px; border:0; border-radius:7px; background:transparent; color:var(--text); text-align:left; cursor:pointer; font-size:12px; }
+.tree-row:hover { background:var(--surface-2); }
+.tree-row.selected { color:var(--accent); background:#cfaaf714; }
+.tree-row small { margin-left:auto; color:var(--muted); font-size:10px; }
+.tree-chevron { width:12px; color:var(--muted); text-align:center; flex:0 0 12px; }
+.tree-root { font-weight:700; font-size:13px; }
+.tree-project { font-weight:600; color:var(--accent); }
+.tree-group { font-weight:550; }
+.tree-leaf { padding-left:27px; color:var(--muted); }
+.tree-branch { margin-left:12px; padding-left:7px; border-left:1px solid var(--border); }

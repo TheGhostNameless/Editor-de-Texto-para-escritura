@@ -1,0 +1,12 @@
+:root {
+  color-scheme: dark;
+  --bg: #121212;
+  --surface: #1a1a1d;
+  --surface-2: #26262b;
+  --border: #2e2e34;
+  --text: #eeeeee;
+  --muted: #8a8a93;
+  --accent: #cfaaf7;
+  --paper-bg: #17171a;
+  --paper-fg: #e6e3ea;
+}
